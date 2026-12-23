@@ -64,6 +64,6 @@
     "@redocly/openapi-core": "1.34.7",
     "js-yaml": "^4.3.2",
     "lightningcss": "1.33.0",
-    "postcss-selector-parser": "^7.1.6"
+    "postcss-selector-parser": "^7.2.1"
   }
 }
